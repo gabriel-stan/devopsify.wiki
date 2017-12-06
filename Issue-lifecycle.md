@@ -11,5 +11,5 @@ For the sake of basic organisation, an issue/task must follow a list of steps in
 - [Start](https://github.com/gabriel-stan/devopsify/projects) the task by moving it to "In Progress" column in project view
 - [Create](https://github.com/gabriel-stan/devopsify/tree/master/docs) related documentation in the appropriate section with a basic description
 - Add link to work done (eg. repo created for testing specific tool)
-- Finish documentation by adding sources used, more description, basic use examples, attributions etc.
-- Mark the issue as "Close" with corresponding comment.
+- Complete documentation by adding sources used, more description, basic use examples, attributions etc.
+- Mark the issue as "Closed" with corresponding comment.
