@@ -1,0 +1,1 @@
+Welcome to the devopsify wiki! Here you can find basic guidelines on project structure and progress management.
